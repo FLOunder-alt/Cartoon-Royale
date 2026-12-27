@@ -1,0 +1,14 @@
+{
+  "name": "cartoon-royale",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A stylized browser-based third-person multiplayer battle royale starter",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
