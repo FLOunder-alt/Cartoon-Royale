@@ -1,0 +1,16 @@
+{
+  "name": "cartoon-royale-cloudflare",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Cartoon Royale browser game on Cloudflare Workers and Durable Objects",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "node --check worker/index.js && node --check public/js/main.js",
+    "preview": "wrangler preview"
+  },
+  "devDependencies": {
+    "wrangler": "^4.135.0"
+  }
+}
